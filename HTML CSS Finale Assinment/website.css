@@ -1,0 +1,412 @@
+@import url('https://fonts.googleapis.com/css2?family=Praise&family=Racing+Sans+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Pacifico&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    scroll-behavior: smooth;
+}
+button, i, .iner-div{
+    cursor: pointer;
+}
+.section-h1{
+    font-size: 50px;
+    padding-bottom: 30px;
+}
+.black{
+    text-align: center;
+    background-color: rgb(255, 165, 180);
+    color: white;
+    padding: 5px;
+    position: sticky;
+    top: 0px;
+    z-index: 10;
+}
+header{
+    background-color: #FFEAE3;
+}
+.header-containt{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 2% 0px 10%;
+}
+header img{
+    height: 140px;
+}
+header .icons{
+    font-size: 30px;
+    padding: 3% 8%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 10px;
+    color:rgb(236, 129, 147);
+}
+.search-bar{
+    display: flex;
+    padding: 5px;
+    border: 2px solid rgb(250, 153, 169);
+    border-radius: 20px;
+}
+header .input input{
+padding: 5px 15px;
+border: none;
+background-color: transparent;
+color: white;
+}
+header .search-button input{
+    padding: 5px 10px;
+    background-color:rgb(250, 153, 169) ;
+    border: none;
+    border-radius: 20px;
+    color: white;
+}
+nav{
+    position: sticky;
+    top: 32px;
+    z-index: 10;
+}
+nav ul{
+    background-color: #5bbbff9c;
+    display: flex;
+    list-style: none;
+    padding: 5px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+nav ul select, option{
+    background-color:transparent;
+    border: none;
+    color:black;
+    outline: none;
+}
+.hero{
+    background-image: url(https://images.pexels.com/photos/1973270/pexels-photo-1973270.jpeg?cs=srgb&dl=pexels-kelvinocta16-1973270.jpg&fm=jpg);
+    background-size: cover;
+    padding: 100PX;
+    color: rgb(255, 165, 180);
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+}
+.hero-containt{
+    display: flex;
+    flex-direction: column;
+    gap: 20PX;
+    width: 35%;   
+}
+.hero h1,.about-me h1, .grid-section .section-title, .Card-section h1{
+    font-size: 65px;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: hotpink;
+    padding-bottom: 30px;
+    text-shadow: 5px 4px 5px  rgba(0, 0, 0, 0.3);
+    transition: 2s ease;
+    z-index: 1;
+}
+.sub{
+    font-weight: bold;
+    color:#5bbbff;
+}
+.hero i{
+    font-size: 22px;
+}
+.hero button, .about-me button, .card button{
+    padding: 20px 20px;
+    width: 48%;
+    background-color:#FFEAE3;
+    /* box-shadow: 0px 10px 0px  rgb(250, 153, 169); */
+    outline: none;
+    border: 1px solid;
+    font-size: 18px;
+    color: rgb(250, 153, 169);
+    border-bottom: 10px solid rgb(250, 153, 169);
+    font-weight: bold;
+    transition: 1s ease;
+    border-radius: 10px;
+}
+.about-me{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 100px;
+    width: 85.2%;
+    height: 400px;
+}
+.about-me div{
+    width: 50%;
+    background-color: #FFEAE3 ;
+    color: rgb(255, 150, 167);
+    height: 100%;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+
+}
+.about-me-containt{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 10%;
+    text-align: center;
+    z-index: 1;
+
+}
+.about-me-img{
+    z-index: 2;
+    
+}
+.about-me-containt h1{
+    font-size: 55px;
+}
+.about-me img{
+    width: 100%;
+    height:100%;
+}
+span{
+    font-weight: bold;
+}
+.grid-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    color: #15c4ff;
+    background-color: #98d8ef73;
+    padding: 40px 0px;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5,1fr);
+    gap: 10px;
+    height: 1200px;
+    width: 90%;
+    }
+.grid>div{
+    background-size: cover;
+    box-shadow: 8px 8px 20px rgba(0,0,0,0.3);
+    border-radius: 40px;
+    overflow: hidden;
+    z-index: 2;
+
+}
+.grid-section .section-title{
+    color: #6ddbff;
+}
+.cat1{
+    grid-column: 1/4;
+    grid-row: 1/2;
+    background-image: url(https://m.media-amazon.com/images/S/aplus-media/vc/f6d9537e-d81a-4496-9c40-4db2893e176b.__CR0,0,970,300_PT0_SX970_V1___.png);
+}
+.cat2{
+    background-image: url(https://m.media-amazon.com/images/I/81XMeJSJN+L._AC_UF894,1000_QL80_.jpg);
+}
+.cat3{
+    background-image: url(https://cdn.shopify.com/s/files/1/0519/1162/2829/files/Importance_of_High_Chair_for_Babies_480x480.png?v=1687327443);
+}
+.cat4{
+    grid-column: 1/2;
+    grid-row: 2/4;
+    background-image: url(https://cdn.shopify.com/s/files/1/0867/3909/1798/files/3bebehabitshiver_1024x1024.jpg?v=1736160916);
+
+}
+.cat5{
+    grid-column: 2/3;
+    grid-row: 2/3;
+    background-image: url(https://images.pexels.com/photos/6849435/pexels-photo-6849435.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1);
+}
+.cat6{
+    grid-column: 3/6;
+    grid-row: 2/3;
+    background-image: url(https://images.ctfassets.net/6m9bd13t776q/68McpGdDJ9Nk25h3Ozf991/e447f04a5d0c23883a7ed058280b1aad/stroller-guide-hero-Stocksy-6021335.png?q=80);
+}
+.cat7{
+    grid-column: 2/5;
+    grid-row: 3/4;
+    font-size: 150%;
+
+}
+.cat8{
+    grid-column: 5/6;
+    grid-row: 3/5;
+    background-image: url(https://images.unsplash.com/photo-1627818713867-2874d226aaee?q=80&w=1450&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+}
+.cat9{
+    grid-column: 1/5;
+    grid-row: 4/6;
+    background-image: url(https://www.decorilla.com/online-decorating/wp-content/uploads/2023/09/Nursery-ideas-with-cute-decor-inspo-and-a-feature-wall.jpg);
+}
+.cat10{
+    grid-column: 5/6;
+    grid-row: 5/6;
+}
+.grid h2{
+    font-family: "Racing Sans One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.grid>div>div{
+    display: none;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition-property: 5s ease;
+}
+.iner-div{
+    transition: 200s ease;
+}
+.grid>div:hover .iner-div{
+    display: block flex;
+    background-color: rgba(0, 0, 0, 0.753);
+}
+.grid>div:hover{
+    box-shadow: 12px 17px 20px rgba(255, 255, 255, 0.753);
+}
+.text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    gap: 10px;
+}
+.text h5{
+    width: 80%;
+}
+.cat8 video{
+    height: 100%;
+    width: 100%;
+    /* position:; */
+}
+.Card-section{
+    background:linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),  url(https://i.pinimg.com/736x/40/42/30/404230803714588c5b65cd284d024092.jpg)
+}
+.Card-section h1{
+    color: #ffd3c5;
+}
+.card-container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 60px;
+}.card{
+    height: 350px;
+    width: 300px;
+    background-color: #FFEAE3;
+    border-radius: 6px;
+    margin:10px 20px;
+    border-radius: 6px;
+    /* overflow: hidden; */
+}
+.card:hover{
+    transform: translateY(-30px);
+    box-shadow: 15px 15px 18px gray;
+}
+.Card-section h1{
+    padding-top: 50px;
+    text-align: center;
+    padding-bottom: 0px;
+}
+.card-text{
+    padding: 10px 25px;
+}
+sup{
+    color: red;
+    font-size: 14px;
+}
+.card img{
+    width: 100%;
+    height: 70%;
+    border-radius: 10px;
+}
+.card p{
+    font-size: 12px;
+    color: gray;
+}
+hr{
+    margin-bottom: 30px;
+    width: 4%;
+    margin-left: 34%;
+    border: 2px solid #ffffff;
+}
+.footer {
+    background: linear-gradient(#ffeae3ad,#FFEAE3);
+    color: #333;
+    font-family: sans-serif;
+    padding-top:40px ;
+  }
+  
+  .footer-container {
+    display: flex;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  
+  .footer-section {
+    flex: 1 1 200px;
+  }
+  
+  .footer-section h4, .footer-section h3 {
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-section ul li a {
+    text-decoration: none;
+    color: #6B7280;
+  }
+  
+  .footer-section ul li a:hover {
+    font-weight: 400px;
+  }
+  
+  .footer-bottom {
+    background-color: rgb(250, 153, 169);
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #E5E7EB;
+    color: #6B7280;
+  }
+h1:hover{
+    transform: translatey(-20px) translatex(10px) scale(1.2);
+    color: white;
+}
+button:hover{
+    color: #FFEAE3;
+    background-color:rgb(250, 153, 169);
+    border-bottom: 10px solid #FFEAE3;
+    transform: translatey(10px) translatex(5px) scale(0.9);
+    box-shadow: 8px 8px 22px rgb(250, 153, 169);
+}
+p:hover{
+    color: white;
+    text-shadow: 2px 2px 2px gray;
+}
+a:hover{
+    color: black;
+    font-weight: bolder;
+}
+
+  
